@@ -1,3 +1,5 @@
+# Slide 1: Title (~30 seconds)
+Hello everyone.Today, I am going to present a paper titled "EspEn Graph for the Spatial Analysis of Entropy in Images," written by Ricardo Alonso Espinosa Medina and published in MDPI Entropy in 2023.
 # Slide 2: Introduction & Motivation (~50 seconds)
 Let’s start with the motivation. Traditional 2D image entropy methods face three major bottlenecks. First, they only output a single global value for the entire image, so they cannot tell us where the regular or irregular regions are located. Second, if we cut an image into small patches, classic methods like SampEn2D become unstable, while running them on a full high-resolution image is computationally too expensive. Third, some methods like DistrEn2D are not sensitive enough to random noise.   To solve this, the author proposes the EspEn Graph. It builds on the high stability of EspEn in small windows, divides the image into small grids called "grains," and converts local entropy values into a pseudo-color heatmap.   
 # Slide 3: Related Work (~45 seconds)
